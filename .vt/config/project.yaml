@@ -1,0 +1,7 @@
+project: vt-canary
+environments: {dev: {role: development, mode: dotnet, targets: {run: {command: [], runtime: dotnet, runner: module-source}, debug: {runner: module-source, runtime: dotnet, command: []}}}}
+schema: vt-project/v1
+type: module
+app_project: vt-canary.csproj
+kind: module
+...

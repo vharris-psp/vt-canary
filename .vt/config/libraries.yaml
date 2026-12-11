@@ -1,0 +1,24 @@
+schema: 1
+libraries:
+  VCanary:
+    repository: vharris-psp/VCanary
+    url: https://github.com/vharris-psp/VCanary.git
+    path: VCanary
+    upstream_branch: main
+    work_branch: vt/vt-canary
+    base_commit: fe47960b1722d913d96cc3153fa52c03c84e73b7
+    version: null
+    sync_commit: d8cd7e906a76e5ebc569c5b3fcbf4375b6f746bb
+    path_bases:
+      "VCanary.VtCanary/Core/.gitkeep": d8cd7e906a76e5ebc569c5b3fcbf4375b6f746bb
+      "VCanary.VtCanary/VCanary.VtCanary.csproj": d8cd7e906a76e5ebc569c5b3fcbf4375b6f746bb
+      "VCanary.csproj": d8cd7e906a76e5ebc569c5b3fcbf4375b6f746bb
+  VTModuleSDK:
+    repository: vharris-psp/VTModuleSDK
+    url: https://github.com/vharris-psp/VTModuleSDK.git
+    path: libs/VTModuleSDK
+    upstream_branch: main
+    work_branch: vt/vt-canary
+    base_commit: b911031670b7a6c86a8bb96c335f124ec1032f6d
+    version: null
+...

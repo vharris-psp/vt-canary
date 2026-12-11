@@ -1,0 +1,15 @@
+[submodule ".vt/sdk"]
+	path = .vt/sdk
+	url = git@github.com:vharris-psp/VTProjectSDK.git
+	branch = main
+	update = checkout
+[submodule "VCanary"]
+	path = VCanary
+	url = https://github.com/vharris-psp/VCanary.git
+	branch = main
+	update = checkout
+[submodule "libs/VTModuleSDK"]
+	path = libs/VTModuleSDK
+	url = https://github.com/vharris-psp/VTModuleSDK.git
+	branch = main
+	update = checkout
